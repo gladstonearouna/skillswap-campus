@@ -22,8 +22,15 @@ if ($useAiven) {
     $options = [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-        PDO::MYSQL_ATTR_SSL_CA => $sslCa
-    ];
+
+        ];
+        
+        if (PHP_VERSION_ID >= 80500) {
+            $options[\Pdo\Mysql::ATTR_SSL_CA] = $sslCa;
+        } else {
+            $options[PDO::MYSQL_ATTR_SSL_CA] = $sslCa;
+        }
+    
 
 } else {
 
