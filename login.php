@@ -46,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Connexion | SkillSwap Campus</title>
-    <link rel="stylesheet" href="/skillswap-campus/assets/css/style.css?v=4">
+    <link rel="stylesheet" href="/assets/css/style.css?v=4">
 </head>
 <body class="auth-body">
 
